@@ -33,6 +33,7 @@ Studied applications of perturbative quantum simulation to quantum information a
 
 ## Awards
 
+- **Top Ten Academic Achievers Award, 3rd Xiaomi Cup** (November 2026). School of Computer Science, Peking University.
 - **National Scholarship for Doctoral Students** (2025–2026 academic year).
 - **Merit Student, Peking University** (2025–2026 academic year).
 - **Special Prize, 19th Challenge Cup — China Youth Science and Technology Innovation Challenge Track** (November 2025). Team award for “Characterizing Pauli-Channel Behavior and Error Mitigation in Quantum Circuits”; participated as the team representative.
